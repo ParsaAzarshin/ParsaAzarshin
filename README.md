@@ -1,48 +1,55 @@
-# 👋 Hi, I'm Parsa Azarshin
+# Hi, I'm Parsa Azarshin 👋
 
-🎯 **Frontend Developer | Vue.js Enthusiast | JavaScript Craftsman**
+**Senior Frontend Engineer | React & TypeScript Specialist | Web Security & Browser Internals**
 
-I’m a passionate Frontend Developer with **6+ years of experience**, focused on crafting elegant, performant, and user-friendly web applications.  
-Currently, I’m building modern solutions at **[Mediana](https://Mediana.ir)** — a CRM and marketing automation platform serving SMEs in Iran.
-
----
-
-### 🚀 About Me
-
-- 🔭 Currently working at **Mediana** as a **Senior Frontend Engineer**
-- 💚 Deeply passionate about **Vue.js**, **React.js**,  **TypeScript**, and modern frontend architectures  
-- ⚡ Experienced in **real-time services**, **Socket.io**, **performance optimization**, and **UX-driven design**
-- 💬 Ask me about **JavaScript**, **TypeScript**, or **frontend best practices**
-- 🌱 Always exploring new technologies like **Next**, **Nuxt**, and **server-side rendering**
-- 📫 Reach me on **[LinkedIn](https://linkedin.com/in/azarshin)**
+Software Engineer with **8+ years of experience** building scalable, reactive, and secure web applications. Based in **Lyon, France**, I focus on modern frontend architectures, browser extensions (Manifest V3), and client-side data protection.
 
 ---
 
-### 🛠️ Tech Stack
+### About Me
 
-| Frontend | Tools & Libraries | Others |
-|----------|-------------------|---------|
-| **Vue.js / Nuxt.js** | **React.js / Next.js** | **Pinia / Vuex / Zustand / Redux / Context API** | **REST / GraphQL** |
-| **TypeScript / JavaScript (ES6+)** | **Vite / Webpack** | **Git / CI/CD** |
-| **HTML / CSS / SCSS** | **TailwindCSS** | **Node.js (basic)** |
-| **Socket.io** | **GSAP / Three.js** | **Remotion / Orval.dev** |
+- 📍 Based in **Lyon, France** — open to Senior Frontend & Full-Stack opportunities across Europe
+- 💼 Previously **Senior Frontend Engineer at Mediana** and **Frontend Technical Lead at Classino**, leading teams and refactoring large-scale platforms into modular React & TypeScript
+- ⚡ Deeply experienced in **real-time reactive architectures** (RxJS, WebSockets), browser internals, and automated testing
+- ✍️ Writing technical deep-dives on **JavaScript engines and browser internals** on [Medium](https://medium.com)
+- 💬 Ask me about **React, TypeScript, RxJS, Chrome Extensions (MV3), or Frontend Architecture**
 
 ---
 
-### 📊 GitHub Stats
+### Featured Projects
+
+- 🛡️ **[ZeroLeak](https://github.com/ParsaAzarshin)** — A developer-security Chrome extension built on **Manifest V3** that detects and prevents sensitive client-side data leaks directly in the browser.
+- 🔍 **LinkedIn Job Automation Scraper** — A local automation tool built with **Python and Playwright** to parse, filter, and extract non-Easy Apply frontend engineering opportunities.
+- 📝 **Browser & JS Engine Deep-Dives** — A technical writing series exploring V8 internals, memory management, and how modern JavaScript engines execute code under the hood.
+
+---
+
+### Tech Stack
+
+| Core & Frameworks | State, Data & Real-Time | Testing, Build & Security |
+| :--- | :--- | :--- |
+| **React.js / Next.js** | **RxJS / WebSockets / Socket.io** | **Vitest / Puppeteer / Playwright** |
+| **TypeScript / JavaScript (ES6+)** | **Zustand / Redux / Context API** | **Chrome Extensions (Manifest V3)** |
+| **Vue.js / Nuxt.js** | **Pinia / Vuex** | **Vite / Webpack / GitLab CI** |
+| **HTML5 / CSS3 / SASS / TailwindCSS** | **REST / GraphQL / Orval.dev** | **Node.js / Python (Scripting)** |
+
+---
+
+### GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ParsaAzarshin&show_icons=true&theme=radical" height="150" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ParsaAzarshin&layout=compact&theme=radical" height="150" />
+  <img src="https://github-readme-stats.vercel.app/api?username=ParsaAzarshin&show_icons=true&theme=tokyonight&hide_border=true" height="150" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ParsaAzarshin&layout=compact&theme=tokyonight&hide_border=true" height="150" />
 </p>
 
 ---
 
-### 🌐 Connect with Me
-- 💼 [LinkedIn](https://linkedin.com/in/azarshin)  
-- 💻 [GitHub](https://github.com/ParsaAzarshin)  
-- 📧 Email: Parsa.azarshin77@gmail.com
+### Connect with Me
+
+- 💼 **LinkedIn:** [linkedin.com/in/azarshin](https://linkedin.com/in/azarshin)
+- 💻 **GitHub:** [github.com/ParsaAzarshin](https://github.com/ParsaAzarshin)
+- 📧 **Email:** parsaazarshin@hotmail.com
 
 ---
 
-⭐️ *If you like my work, consider giving a star to my repositories!*
+*If you find my projects or articles useful, feel free to star a repository or reach out!*
